@@ -111,7 +111,7 @@ export const GET: APIRoute = async (context) => {
       .slice(0, 50)
       .map((item): RSSFeedItem => {
         // might want to increment this for things published the same day, since clients might not respect the actual feed ordering
-        const pubDate = new Date(item.dateFinished);
+        const pubDate = new Date(`${item.dateFinished}T22:00:00-08:00`);
 
         return item.type === "article"
           ? {

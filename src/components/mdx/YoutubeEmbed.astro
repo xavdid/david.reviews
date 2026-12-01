@@ -21,7 +21,7 @@ if (!youtubeId) {
     class:list={["absolute", "top-0", "left-0", "w-full", "h-full"]}
     src={`https://www.youtube-nocookie.com/embed/${youtubeId}?${stringify({
       ...params,
-      // don't show related videos at the end of the embe
+      // don't show related videos at the end of the embed
       rel: 0,
     })}`}
     allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture"
