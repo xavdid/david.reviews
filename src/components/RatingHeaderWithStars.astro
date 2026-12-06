@@ -8,6 +8,6 @@ type Props = {
 const { rating } = Astro.props;
 ---
 
-<h2 class="pb-2 pt-6 text-3xl font-bold">
+<h2 class="pb-2 pt-6 text-3xl font-bold" id={`rating-${rating}`}>
   <Rating classes={["inline"]} rating={rating} starHeight="h-6" />: <slot />
 </h2>
